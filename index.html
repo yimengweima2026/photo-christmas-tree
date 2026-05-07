@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Christmas Tree</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #020402;
+        color: #f7dfa0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.16), transparent 34rem),
+          #020402;
+      }
+
+      main {
+        width: min(760px, calc(100vw - 32px));
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 18px;
+        font-size: clamp(38px, 8vw, 76px);
+        font-weight: 400;
+        letter-spacing: 3px;
+        line-height: 1;
+      }
+
+      p {
+        margin: 0 auto 26px;
+        max-width: 560px;
+        color: rgba(247, 223, 160, 0.72);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 1.8;
+      }
+
+      .links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      a {
+        display: grid;
+        min-height: 78px;
+        place-items: center;
+        border: 1px solid rgba(212, 175, 55, 0.48);
+        color: #f7dfa0;
+        background: rgba(0, 0, 0, 0.42);
+        text-decoration: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      a:hover {
+        color: #020402;
+        background: #d4af37;
+      }
+
+      @media (max-width: 620px) {
+        .links {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Merry Christmas</h1>
+      <p>Choose a version. Click or tap the tree to scatter it, then click or tap again to focus a photo.</p>
+      <div class="links">
+        <a href="./vite/">Photo Tree</a>
+        <a href="./direct/">Direct HTML</a>
+      </div>
+    </main>
+  </body>
+</html>
